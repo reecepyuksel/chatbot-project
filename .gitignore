@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+.env.*
+# OS
+.DS_Store
+Thumbs.db
+# VSCode
+.vscode/
+.gradio/

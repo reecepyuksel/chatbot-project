@@ -1,0 +1,8 @@
+google-generativeai>=0.8.3
+gradio == 5.49.1
+python-dotenv == 1.0.1
+gradio
+google-generativeai
+python-dotenv
+scikit-learn  
+numpy
